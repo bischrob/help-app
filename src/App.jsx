@@ -189,10 +189,10 @@ function App() {
                 >
                   <ListItemText
                     primary={item.title}
-                    primaryTypographyProps={{
+                    slotProps={{ primary: {
                       fontWeight: 700,
                       textDecoration: 'underline',
-                    }}
+                    } }}
                   />
                 </ListItemButton>
               </ListItem>
@@ -212,10 +212,10 @@ function App() {
               >
                 <ListItemText
                   primary={item.title}
-                  primaryTypographyProps={{
+                  slotProps={{ primary: {
                     fontWeight: 700,
                     textDecoration: 'underline',
-                  }}
+                  } }}
                 />
               </ListItemButton>
             </ListItem>
@@ -384,10 +384,10 @@ function App() {
                       >
                         <ListItemText
                           primary={heading.text}
-                          primaryTypographyProps={{
+                          slotProps={{ primary: {
                             fontSize: '0.85rem',
                             lineHeight: 1.25,
-                          }}
+                          } }}
                         />
                       </ListItemButton>
                     </ListItem>
